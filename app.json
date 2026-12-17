@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Список заморозки",
+    "slug": "freezer-list-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#ffffff"
+    },
+    "plugins": [
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Разрешите приложению использовать Face ID для защиты вашего списка заморозки."
+        }
+      ],
+      "expo-notifications"
+    ],
+    "android": {
+      "package": "com.example.freezerlist",
+      "versionCode": 1
+    },
+    "ios": {
+      "bundleIdentifier": "com.example.freezerlist",
+      "buildNumber": "1.0.0"
+    }
+  }
+}
